@@ -2,7 +2,7 @@
 
 **`Engenheiro de Software`**
 
-Sou estudante de Engenharia de Software na UCSAL,possuo formação técnica em Desenvolvimento de Sistemas pelo SENAI CIMATEC (2022). Busco ativamente aplicar meus conhecimentos em desenvolvimento de software em projetos pessoas. Tenho foco prático em tecnologias como Java, porém estou totalmente aberto a aprender a atuar com novas linguagens. Meu objetivo é contribuir para projetos inovadores, aprender com desenvolvedores experientes e consolidar minha carreira como Engenheiro de Software.
+Sou estudante de Engenharia de Software na UCSAL, possuo formação técnica em Desenvolvimento de Sistemas pelo SENAI CIMATEC (2022). Busco ativamente aplicar meus conhecimentos em desenvolvimento de software em projetos pessoas. Tenho foco prático em tecnologias como Java, porém estou totalmente aberto a aprender a atuar com novas linguagens. Meu objetivo é contribuir para projetos inovadores, aprender com desenvolvedores experientes e consolidar minha carreira como Engenheiro de Software.
 
 
 <p>
